@@ -1,129 +1,97 @@
 <!doctype html>
-<html lang=en>
-    <head>
-        <meta name=viewport content="width=device-width,initial-scale=1">
-        <meta name=description content="Software Engineer - Alex Wardega">
-        <meta name=author content="Alex Wardega">
-        <title>Alex Wardega</title>
-        <link rel="icon" type="image/x-icon" href="/images/assets/favicon.ico">
-        <link rel=stylesheet href="/assets/style.css" type=text/css media=all>
-    </head>
-    <body>
-        <div id="particles-js"></div>
-        <header class=site-header>
-            <nav class=site-nav>
-                <a class=logo href=/en>Alex Wardega</a>
-                <ul class=menu>
-                    <li>
-                        <a href=/en/about>About Me</a>
-                    </li>
-                    <li>
-                        <a href=/en/experience>Experience</a>
-                    </li>
-                    <li>
-                        <a href=/en/projects class=active>Projects</a>
-                    </li>
-                    <li>
-                        <a href=/en/contact>Contact Me</a>
-                    </li>
-                </ul>
-                <ul class=menu>
-                    <li>
-                        <a href=/pl/projects/buff-ch-checker>Polski</a>
-                    </li>
-                </ul>
-            </nav>
-            <style>
-                .menu .active {
-                    font-weight: 700
-                }
-            </style>
-        </header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>buff-ch-checker — Alex Wardega</title>
+  <meta name="description" content="buff-ch-checker — Firefox and Chrome extension for buff163.">
+  <meta name="author" content="Alex Wardega">
+  <link rel="icon" href="/images/assets/favicon.ico" type="image/x-icon">
+  <link rel="canonical" href="https://olek.co.nz/en/projects/buff-ch-checker/">
+  <link rel="alternate" hreflang="en" href="https://olek.co.nz/en/projects/buff-ch-checker/">
+  <link rel="alternate" hreflang="pl" href="https://olek.co.nz/pl/projects/buff-ch-checker/">
+  <link rel="alternate" hreflang="x-default" href="https://olek.co.nz/en/projects/buff-ch-checker/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div id="particles-js" aria-hidden="true"></div>
 
-        <main class=content>
+  <div class="shell">
+      <aside class="rail">
+        <div>
+          <a class="rail-name" href="/en/"><span>Alex</span><span>Wardega</span></a>
+          <div class="rail-meta">
+            <div>C++ / Python Engineer</div>
+            <div class="loc">Auckland, New Zealand</div>
+          </div>
+        </div>
 
-            <figure class=full-width>
-                <picture>
-                    <img src=/images/projects/buff-ch-checker-banner.png alt="Cover image" loading=lazy decoding=async>
-                </picture>
-            </figure>
+        <nav class="rail-nav" aria-label="Site">
+        <a href="/en/about">about</a>
+        <a href="/en/projects" aria-current="page">projects</a>
+        <a class="dl" href="/assets/AlexW_Resume.pdf" download>resume</a>
+        </nav>
 
-            <div class="showcase-card">
-                <div class="showcase-header">
-                  <img src=/images/projects/buff-ch-checker-logo.jpg class="project-icon">
-                  <h1>buff-ch-checker</h1>
-                </div>
-              
-                <div class="tech-stack">
-                      <div class="tech-badge">
-                        <div class="tech-icon">
-                          <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                            <path fill="#fff" d="M13.328,18.432 C11.583,18.432 10.455,17.6 9.905,16.512 L9.905,16.512 L11.435,15.626 C11.838,16.284 
-                                                      12.361,16.767 13.288,16.767 C14.066,16.767 14.563,16.378 14.563,15.841 C14.563,15.033 13.485,14.717 12.724,14.391 
-                                                      C11.368,13.814 10.468,13.089 10.468,11.558 C10.468,10.149 11.542,9.075 13.221,9.075 C14.415,9.075 15.275,9.491 
-                                                      15.892,10.578 L14.429,11.518 C14.107,10.941 13.758,10.713 13.221,10.713 C12.67,10.713 12.321,11.062 12.321,11.518 
-                                                      C12.321,12.082 12.67,12.31 13.476,12.659 C15.165,13.383 16.443,13.952 16.443,15.814 C16.443,17.506 15.114,18.432 
-                                                      13.328,18.432 L13.328,18.432 Z M9,15.599 C9,17.546 7.801,18.575 6.136,18.575 C4.632,18.575 3.731,18 3.288,17 
-                                                      L3.273,17 L3.266,17 L3.262,17 L4.791,15.931 C5.086,16.454 5.352,16.825 5.996,16.825 C6.614,16.825 7,16.512 
-                                                      7,15.573 L7,9 L9,9 L9,15.599 Z M-2,20 L18,20 L18,0 L-2,0 L-2,20 Z" />
-                          </svg>
-                        </div>
-                        <span>JavaScript</span>
-                      </div>
+        <div class="rail-foot">
+          <div class="rail-social">
+          <a href="mailto:alexjwardega@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4C1.89543 4 1 4.89543 1 6V18C1 19.1046 1.89543 20 3 20H21C22.1046 20 23 19.1046 23 18V6C23 4.89543 22.1046 4 21 4H3ZM3 6L12 12L21 6V8L12 14L3 8V6Z" fill="currentColor"/></svg></a>
+          <a href="https://github.com/0lekW" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.419 4.865 20.167 8.84 21.539C9.34 21.632 9.52 21.324 9.52 21.058C9.52 20.816 9.512 20.141 9.508 19.308C6.726 19.91 6.139 17.961 6.139 17.961C5.685 16.811 5.028 16.504 5.028 16.504C4.128 15.91 5.095 15.922 5.095 15.922C6.092 15.993 6.62 16.931 6.62 16.931C7.52 18.434 8.97 18.008 9.54 17.752C9.631 17.115 9.889 16.691 10.175 16.45C7.955 16.209 5.62 15.379 5.62 11.578C5.62 10.48 6.015 9.583 6.641 8.882C6.54 8.627 6.195 7.614 6.739 6.215C6.739 6.215 7.587 5.947 9.497 7.261C10.295 7.039 11.15 6.929 12 6.925C12.85 6.929 13.705 7.039 14.503 7.261C16.413 5.947 17.261 6.215 17.261 6.215C17.805 7.614 17.46 8.627 17.359 8.882C17.985 9.583 18.38 10.48 18.38 11.578C18.38 15.389 16.045 16.209 13.825 16.45C14.175 16.74 14.515 17.32 14.515 18.185C14.515 19.37 14.499 20.72 14.499 21.058C14.499 21.324 14.679 21.632 15.179 21.539C19.154 20.167 22.019 16.419 22.019 12C22.019 6.477 17.542 2 12.019 2H12Z" fill="currentColor"/></svg></a>
+          <a href="https://www.linkedin.com/in/alex-wardega-2b3b16267/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" fill="currentColor"/></svg></a>
+          </div>
+          <div class="rail-lang">
+            <span class="on">EN</span> / <a href="/pl/projects/buff-ch-checker/" hreflang="pl">PL</a>
+          </div>
+        </div>
+      </aside>
 
-                      <div class="tech-badge">
-                        <div class="tech-icon">
-                          <svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg">
-                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                            <g id="SVGRepo_iconCarrier">
-                              <path d="M7.99999 5C7.69206 5 7.4013 5.14187 7.21179 5.38459C7.02228 5.6273 6.95517 5.94379 7.02985 6.24254L8.02985 10.2425C8.14114 10.6877 8.54113 11 8.99999 11H13.8C13.9105 11 14 11.0895 14 11.2V13.5029C14 13.556 13.9789 13.6069 13.9414 13.6444L12.1414 15.4444C12.0633 15.5225 11.9367 15.5225 11.8586 15.4444L9.7071 13.2929C9.31658 12.9024 8.68341 12.9024 8.29289 13.2929C7.90236 13.6834 7.90236 14.3166 8.29289 14.7071L11.2929 17.7071C11.6834 18.0976 12.3166 18.0976 12.7071 17.7071L15.7071 14.7071C15.8946 14.5196 16 14.2652 16 14V10C16 9.44772 15.5523 9 15 9H9.93693C9.84515 9 9.76516 8.93754 9.7429 8.84851L9.3429 7.24851C9.31134 7.12228 9.40681 7 9.53693 7H16C16.5523 7 17 6.55228 17 6C17 5.44772 16.5523 5 16 5H7.99999Z" fill="#fff"></path>
-                              <path fill-rule="evenodd" clip-rule="evenodd" d="M4.30601 1C2.48037 1 1.07798 2.61696 1.33617 4.42426L2.90518 15.4074C3.00667 16.1178 3.35945 16.7683 3.89952 17.2409L10.0245 22.6002C11.1556 23.5899 12.8444 23.5899 13.9755 22.6002L20.1005 17.2409C20.6405 16.7683 20.9933 16.1178 21.0948 15.4074L22.6638 4.42426C22.922 2.61696 21.5196 1 19.694 1H4.30601ZM3.31606 4.14142C3.23 3.53899 3.69746 3 4.30601 3H19.694C20.3025 3 20.77 3.53899 20.6839 4.14142L19.1149 15.1245C19.0811 15.3613 18.9635 15.5782 18.7835 15.7357L12.6585 21.095C12.2815 21.4249 11.7185 21.4249 11.3415 21.095L5.21653 15.7357C5.0365 15.5782 4.91891 15.3613 4.88508 15.1245L3.31606 4.14142Z" fill="#fff"></path>
-                            </g>
-                          </svg>
-                        </div>
-                        <span>HTML</span>
-                      </div>
-                </div>
-              
-                <p class="project-desc">Firefox and Chrome extension for displaying the blue % of case hardened skins.</p>
-                
-                <a href="https://github.com/0lekW/buff-ch-checker" target="_blank">
-                  <button class="cta-button">Open</button>
-                </a>
-            </div>
+    <main class="main">
+      <div class="main-body">
+        <figure>
+          <img src="/images/projects/buff-ch-checker-banner.png" alt="buff-ch-checker" width="1177" height="451" fetchpriority="high" decoding="async">
+        </figure>
 
-            <h2>Why did I make buff-ch-checker?</h2>
-            <p>
-                Counterstrike is a popular first-person shooter game that features a marketplace for in-game items, including weapon skins. Case hardened skins are a type of weapon skin that have a unique pattern and color scheme, with the blue percentage being a key factor in their value. <br><br>
-                This project was created to help me and others quickly check the blue percentage of case hardened skins on the Buff163 marketplace.
-                <br><br>The incentive is to quickly determine if a skin is worth purchasing based on its blue percentage, which is a key factor in the value of case hardened skins.
-            </p>
+        <div class="showcase">
+          <div class="showcase-top">
+            <img src="/images/projects/buff-ch-checker-logo.jpg" alt="" width="1000" height="1000" loading="lazy" decoding="async">
+            <h1>buff-ch-checker</h1>
+          </div>
+          <p class="showcase-desc">Firefox and Chrome extension for displaying the blue % of case hardened skins.</p>
+          <div class="tech">
+              <span class="chip"><svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"> <path fill="currentColor" d="M13.328,18.432 C11.583,18.432 10.455,17.6 9.905,16.512 L9.905,16.512 L11.435,15.626 C11.838,16.284 12.361,16.767 13.288,16.767 C14.066,16.767 14.563,16.378 14.563,15.841 C14.563,15.033 13.485,14.717 12.724,14.391 C11.368,13.814 10.468,13.089 10.468,11.558 C10.468,10.149 11.542,9.075 13.221,9.075 C14.415,9.075 15.275,9.491 15.892,10.578 L14.429,11.518 C14.107,10.941 13.758,10.713 13.221,10.713 C12.67,10.713 12.321,11.062 12.321,11.518 C12.321,12.082 12.67,12.31 13.476,12.659 C15.165,13.383 16.443,13.952 16.443,15.814 C16.443,17.506 15.114,18.432 13.328,18.432 L13.328,18.432 Z M9,15.599 C9,17.546 7.801,18.575 6.136,18.575 C4.632,18.575 3.731,18 3.288,17 L3.273,17 L3.266,17 L3.262,17 L4.791,15.931 C5.086,16.454 5.352,16.825 5.996,16.825 C6.614,16.825 7,16.512 7,15.573 L7,9 L9,9 L9,15.599 Z M-2,20 L18,20 L18,0 L-2,0 L-2,20 Z" /> </svg>JavaScript</span>
+              <span class="chip"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"> <g id="SVGRepo_bgCarrier" stroke-width="0"></g> <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g> <g id="SVGRepo_iconCarrier"> <path d="M7.99999 5C7.69206 5 7.4013 5.14187 7.21179 5.38459C7.02228 5.6273 6.95517 5.94379 7.02985 6.24254L8.02985 10.2425C8.14114 10.6877 8.54113 11 8.99999 11H13.8C13.9105 11 14 11.0895 14 11.2V13.5029C14 13.556 13.9789 13.6069 13.9414 13.6444L12.1414 15.4444C12.0633 15.5225 11.9367 15.5225 11.8586 15.4444L9.7071 13.2929C9.31658 12.9024 8.68341 12.9024 8.29289 13.2929C7.90236 13.6834 7.90236 14.3166 8.29289 14.7071L11.2929 17.7071C11.6834 18.0976 12.3166 18.0976 12.7071 17.7071L15.7071 14.7071C15.8946 14.5196 16 14.2652 16 14V10C16 9.44772 15.5523 9 15 9H9.93693C9.84515 9 9.76516 8.93754 9.7429 8.84851L9.3429 7.24851C9.31134 7.12228 9.40681 7 9.53693 7H16C16.5523 7 17 6.55228 17 6C17 5.44772 16.5523 5 16 5H7.99999Z" fill="currentColor"></path> <path fill-rule="evenodd" clip-rule="evenodd" d="M4.30601 1C2.48037 1 1.07798 2.61696 1.33617 4.42426L2.90518 15.4074C3.00667 16.1178 3.35945 16.7683 3.89952 17.2409L10.0245 22.6002C11.1556 23.5899 12.8444 23.5899 13.9755 22.6002L20.1005 17.2409C20.6405 16.7683 20.9933 16.1178 21.0948 15.4074L22.6638 4.42426C22.922 2.61696 21.5196 1 19.694 1H4.30601ZM3.31606 4.14142C3.23 3.53899 3.69746 3 4.30601 3H19.694C20.3025 3 20.77 3.53899 20.6839 4.14142L19.1149 15.1245C19.0811 15.3613 18.9635 15.5782 18.7835 15.7357L12.6585 21.095C12.2815 21.4249 11.7185 21.4249 11.3415 21.095L5.21653 15.7357C5.0365 15.5782 4.91891 15.3613 4.88508 15.1245L3.31606 4.14142Z" fill="currentColor"></path> </g> </svg>HTML</span>
+          </div>
+            <a class="btn" href="https://github.com/0lekW/buff-ch-checker" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&rarr;</span></a>
+        </div>
 
-            <h2>What does this project contain?</h2>
-            <ul>
-                <li>Firefox and Chrome browser extension for Buff163 marketplace</li>
-                <li>Real-time Case Hardened blue percentage display on item listings</li>
-                <li>Embedded blue gem pattern database (no external API calls needed)</li>
-                <li>Color-coded badges based on blue percentage tiers</li>
-                <li>Configurable AK-47 metric selection (top, magazine, overall, or any blue)</li>
-                <li>Automatic detection and processing of Case Hardened items</li>
-                <li>Detailed tooltips showing all pattern metrics and paint seeds</li>
-                <li>Dynamic content observation for pagination and filters</li>
-            </ul>
+        <div class="prose">
+        <h2>Why did I make buff-ch-checker?</h2>
+        <p>Counter-Strike is a popular first-person shooter game that features a marketplace for in-game items, including weapon skins. Case hardened skins are a type of weapon skin that have a unique pattern and colour scheme, with the blue percentage being a key factor in their value.</p>
+        <p>This project was created to help me and others quickly check the blue percentage of case hardened skins on the Buff163 marketplace. The incentive is to quickly determine if a skin is worth purchasing based on its blue percentage.</p>
+        <h2>What does this project contain?</h2>
+        <ul>
+          <li>Firefox and Chrome browser extension for the Buff163 marketplace</li>
+          <li>Real-time Case Hardened blue percentage display on item listings</li>
+          <li>Embedded blue gem pattern database (no external API calls needed)</li>
+          <li>Colour-coded badges based on blue percentage tiers</li>
+          <li>Configurable AK-47 metric selection (top, magazine, overall, or any blue)</li>
+          <li>Automatic detection and processing of Case Hardened items</li>
+          <li>Detailed tooltips showing all pattern metrics and paint seeds</li>
+          <li>Dynamic content observation for pagination and filters</li>
+        </ul>
+        </div>
+      </div>
 
-        </main>
+        <footer class="foot">
+          <span>Alex Wardega — built in New Zealand</span>
+          <span><a href="https://github.com/0lekW" target="_blank" rel="noopener">source on GitHub</a></span>
+        </footer>
+    </main>
+  </div>
 
-        <footer class="site-footer">
-            <p>Alex Wardega | Created in New Zealand</p>
-            <p class="credits">
-                Check this websites source out on my
-              <a href="https://github.com/0lekW" target="_blank" rel="noopener">GitHub</a>.
-            </p>
-          </footer>
-
-          <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-          <script src="/assets/particles-init.js"></script>
-
-    </body>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="/assets/particles-init.js" defer></script>
+</body>
 </html>

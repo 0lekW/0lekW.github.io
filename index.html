@@ -1,19 +1,33 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <script>
-        // Get browser language
-        const language = navigator.language || navigator.userLanguage;
-        
-        // Redirect based on language 
-        if (language.startsWith('pl')) {
-            window.location.href = "/pl/"; 
-        } else {
-            window.location.href = "/en/";
-        }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Wardega</title>
+  <link rel="icon" href="/images/assets/favicon.ico" type="image/x-icon">
+  <link rel="canonical" href="https://olek.co.nz/en/">
+  <link rel="alternate" hreflang="en" href="https://olek.co.nz/en/">
+  <link rel="alternate" hreflang="pl" href="https://olek.co.nz/pl/">
+  <link rel="alternate" hreflang="x-default" href="https://olek.co.nz/en/">
+  <meta http-equiv="refresh" content="0; url=/en/">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #120c0e;
+      color: #a3918f;
+      font: 400 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    a { color: #f2a65a; }
+  </style>
+  <script>
+    var l = navigator.language || navigator.userLanguage || "";
+    location.replace(l.toLowerCase().indexOf("pl") === 0 ? "/pl/" : "/en/");
+  </script>
 </head>
 <body>
-    <p>Redirecting to <a href="/en/">English version</a>...</p>
+  <p>Redirecting &mdash; <a href="/en/">English</a> / <a href="/pl/">Polski</a></p>
 </body>
 </html>

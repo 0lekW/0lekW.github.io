@@ -1,76 +1,94 @@
 <!doctype html>
-<html lang=pl>
+<html lang="pl">
 <head>
-  <meta name=viewport content="width=device-width,initial-scale=1">
-  <meta name=description content="olekViz - Projekt">
-  <meta name=author content="Alex Wardega">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>olekViz — Alex Wardega</title>
-  <link rel="icon" type="image/x-icon" href="/images/assets/favicon.ico">
-  <link rel=stylesheet href="/assets/style.css">
+  <meta name="description" content="olekViz — Efektowne wizualizacje audio dla Windows, napisane w C++ i JUCE.">
+  <meta name="author" content="Alex Wardega">
+  <link rel="icon" href="/images/assets/favicon.ico" type="image/x-icon">
+  <link rel="canonical" href="https://olek.co.nz/pl/projects/olekViz/">
+  <link rel="alternate" hreflang="en" href="https://olek.co.nz/en/projects/olekViz/">
+  <link rel="alternate" hreflang="pl" href="https://olek.co.nz/pl/projects/olekViz/">
+  <link rel="alternate" hreflang="x-default" href="https://olek.co.nz/en/projects/olekViz/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<div id="particles-js"></div>
-<header class=site-header>
-  <nav class=site-nav>
-    <a class=logo href=/pl>Alex Wardega</a>
-    <ul class=menu>
-      <li><a href=/pl/about>O&nbsp;mnie</a></li>
-      <li><a href=/pl/experience>Doświadczenie</a></li>
-      <li><a href=/pl/projects class=active>Projekty</a></li>
-      <li><a href=/pl/contact>Kontakt</a></li>
-    </ul>
-    <ul class=menu>
-      <li><a href=/en/projects/olekViz/>English</a></li>
-    </ul>
-  </nav>
-  <style>.menu .active{font-weight:700}</style>
-</header>
-<main class=content>
-  <figure class=full-width><picture><img src=/images/projects/olekviz-banner.png alt="olekViz" loading=lazy decoding=async></picture></figure>
-  <div class="showcase-card">
-    <div class="showcase-header"><img src=/images/projects/olekviz-logo.png class="project-icon"><h1>olekViz</h1></div>
-    <div class="tech-stack">
-      <div class="tech-badge">
-          <div class="tech-icon">
-            <svg viewBox="0 0 312.553 312.553" xmlns="http://www.w3.org/2000/svg">
-              <path fill="#fff" d="M302.553,0H10C4.477,0,0,4.478,0,10v292.553c0,5.522,4.477,10,10,10h292.553c5.523,0,10-4.478,10-10V10 C312.553,4.478,308.076,0,302.553,0z M122.031,193.288c-9.481,8.296-21.592,12.865-34.102,12.865 c-28.108,0-50.976-22.4-50.976-49.934c0-27.47,22.868-49.818,50.976-49.818c12.527,0,24.597,4.53,33.987,12.756 c3.874,3.392,4.263,9.283,0.87,13.156c-3.393,3.874-9.283,4.263-13.157,0.869c-5.988-5.245-13.695-8.135-21.7-8.135 c-17.827,0-32.33,13.983-32.33,31.172c0,17.251,14.503,31.286,32.33,31.286c7.992,0,15.742-2.931,21.822-8.251 c3.875-3.393,9.765-2.998,13.156,0.877C126.298,184.007,125.906,189.898,122.031,193.288z M185.951,165.6h-18.789v18.79 c0,5.149-4.174,9.323-9.324,9.323s-9.324-4.174-9.324-9.323V165.6h-18.788c-5.149,0-9.324-4.174-9.324-9.323 s4.174-9.323,9.324-9.323h18.788v-18.789c0-5.149,4.174-9.323,9.324-9.323s9.324,4.174,9.324,9.323v18.789h18.789 c5.149,0,9.324,4.174,9.324,9.323S191.101,165.6,185.951,165.6z M266.276,165.6h-18.789v18.79c0,5.149-4.174,9.323-9.324,9.323 c-5.149,0-9.324-4.174-9.324-9.323V165.6h-18.788c-5.149,0-9.324-4.174-9.324-9.323s4.174-9.323,9.324-9.323h18.788v-18.789 c0-5.149,4.174-9.323,9.324-9.323c5.149,0,9.324,4.174,9.324,9.323v18.789h18.789c5.149,0,9.324,4.174,9.324,9.323 S271.426,165.6,266.276,165.6z"/>
-            </svg>
+  <div id="particles-js" aria-hidden="true"></div>
+
+  <div class="shell">
+      <aside class="rail">
+        <div>
+          <a class="rail-name" href="/pl/"><span>Alex</span><span>Wardega</span></a>
+          <div class="rail-meta">
+            <div>Inżynier C++ / Python</div>
+            <div class="loc">Auckland, Nowa Zelandia</div>
           </div>
-          <span>C++</span>
         </div>
-    
-        <div class="tech-badge">
-          <div class="tech-icon">
-            <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-              <g fill="#fff" fill-rule="evenodd">
-                <path d="M128 226c-54.124 0-98-43.876-98-98s43.876-98 98-98 98 43.876 98 98-43.876 98-98 98zm0-7c50.258 0 91-40.742 91-91s-40.742-91-91-91-91 40.742-91 91 40.742 91 91 91z"/>
-                <path d="M52.163 94.493C56.357 84.463 62.375 78.633 64 76.984c1.625-1.648 3.932-.844 5.477 0 1.545.845 40.273 39.636 42.002 41.584 1.728 1.948 3.56 4.854-1.401 4.854-4.962 0-53.708-.426-57.915-.716-4.208-.291-5.45-2.745-5.45-4.841s1.255-13.341 5.45-23.372zM99.015 51.34c10.059-4.127 17.23-3.856 19.545-3.872 2.315-.016 3.377 2.183 3.873 3.872.495 1.69.855 56.835.7 59.434-.156 2.6-.113 5.483-3.621 1.974-3.509-3.508-37.677-38.278-40.446-41.458-2.77-3.181-1.913-5.795-.43-7.277 1.482-1.482 10.32-8.545 20.38-12.673zm61.492.823c10.03 4.194 15.86 10.212 17.509 11.837 1.648 1.625.844 3.932 0 5.477-.845 1.545-39.636 40.273-41.584 42.002-1.948 1.728-4.854 3.56-4.854-1.401 0-4.962.426-53.708.716-57.915.291-4.208 2.745-5.45 4.841-5.45s13.341 1.255 23.372 5.45zm43.153 46.852c4.127 10.059 3.856 17.23 3.872 19.545.016 2.315-2.183 3.377-3.872 3.873-1.69.495-56.835.855-59.434.7-2.6-.156-5.483-.113-1.974-3.621 3.508-3.509 38.278-37.677 41.458-40.446 3.181-2.77 5.795-1.913 7.277-.43 1.482 1.482 8.545 10.32 12.673 20.38zm-.823 62.492c-4.194 10.03-10.212 15.86-11.837 17.509-1.625 1.648-3.932.844-5.477 0-1.545-.845-40.273-39.636-42.002-41.584-1.728-1.948-3.56-4.854 1.401-4.854 4.962 0 53.708.426 57.915.716 4.208.291 5.45 2.745 5.45 4.841s-1.255 13.341-5.45 23.372zm-46.852 43.153c-10.059 4.127-17.23 3.856-19.545 3.872-2.315.016-3.377-2.183-3.873-3.872-.495-1.69-.855-56.835-.7-59.434.156-2.6.113-5.483 3.621-1.974 3.509 3.508 37.677 38.278 40.446 41.458 2.77 3.181 1.913 5.795.43 7.277-1.482 1.482-10.32 8.545-20.38 12.673zm-61.492-.823c-10.03-4.194-15.86-10.212-17.509-11.837-1.648-1.625-.844-3.932 0-5.477.845-1.545 39.636-40.273 41.584-42.002 1.948-1.728 4.854-3.56 4.854 1.401 0 4.962-.426 53.708-.716 57.915-.291 4.208-2.745 5.45-4.841 5.45s-13.341-1.255-23.372-5.45zM51.34 156.985c-4.127-10.059-3.856-17.23-3.872-19.545-.016-2.315 2.183-3.377 3.872-3.873 1.69-.495 56.835-.855 59.434-.7 2.6.156 5.483.113 1.974 3.621-3.508 3.509-38.278 37.677-41.458 40.446-3.181 2.77-5.795 1.913-7.277.43-1.482-1.482-8.545-10.32-12.673-20.38z"/>
-              </g>
-            </svg>
+
+        <nav class="rail-nav" aria-label="Nawigacja">
+        <a href="/pl/about">o mnie</a>
+        <a href="/pl/projects" aria-current="page">projekty</a>
+        <a class="dl" href="/assets/AlexW_Resume.pdf" download>CV</a>
+        </nav>
+
+        <div class="rail-foot">
+          <div class="rail-social">
+          <a href="mailto:alexjwardega@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4C1.89543 4 1 4.89543 1 6V18C1 19.1046 1.89543 20 3 20H21C22.1046 20 23 19.1046 23 18V6C23 4.89543 22.1046 4 21 4H3ZM3 6L12 12L21 6V8L12 14L3 8V6Z" fill="currentColor"/></svg></a>
+          <a href="https://github.com/0lekW" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.419 4.865 20.167 8.84 21.539C9.34 21.632 9.52 21.324 9.52 21.058C9.52 20.816 9.512 20.141 9.508 19.308C6.726 19.91 6.139 17.961 6.139 17.961C5.685 16.811 5.028 16.504 5.028 16.504C4.128 15.91 5.095 15.922 5.095 15.922C6.092 15.993 6.62 16.931 6.62 16.931C7.52 18.434 8.97 18.008 9.54 17.752C9.631 17.115 9.889 16.691 10.175 16.45C7.955 16.209 5.62 15.379 5.62 11.578C5.62 10.48 6.015 9.583 6.641 8.882C6.54 8.627 6.195 7.614 6.739 6.215C6.739 6.215 7.587 5.947 9.497 7.261C10.295 7.039 11.15 6.929 12 6.925C12.85 6.929 13.705 7.039 14.503 7.261C16.413 5.947 17.261 6.215 17.261 6.215C17.805 7.614 17.46 8.627 17.359 8.882C17.985 9.583 18.38 10.48 18.38 11.578C18.38 15.389 16.045 16.209 13.825 16.45C14.175 16.74 14.515 17.32 14.515 18.185C14.515 19.37 14.499 20.72 14.499 21.058C14.499 21.324 14.679 21.632 15.179 21.539C19.154 20.167 22.019 16.419 22.019 12C22.019 6.477 17.542 2 12.019 2H12Z" fill="currentColor"/></svg></a>
+          <a href="https://www.linkedin.com/in/alex-wardega-2b3b16267/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" fill="currentColor"/></svg></a>
           </div>
-          <span>JUCE</span>
+          <div class="rail-lang">
+            <span class="on">PL</span> / <a href="/en/projects/olekViz/" hreflang="en">EN</a>
+          </div>
         </div>
-  </div>
-    <p class="project-desc">Inteligentne wizualizacje audio dla systemu lub programu.</p>
-    <a href="" target=_blank><button class="cta-button">Wkrótce</button></a>
+      </aside>
+
+    <main class="main">
+      <div class="main-body">
+        <figure>
+          <img src="/images/projects/olekviz-banner.png" alt="olekViz" width="1110" height="229" fetchpriority="high" decoding="async">
+        </figure>
+
+        <div class="showcase">
+          <div class="showcase-top">
+            <img src="/images/projects/olekviz-logo.png" alt="" width="690" height="692" loading="lazy" decoding="async">
+            <h1>olekViz</h1>
+          </div>
+          <p class="showcase-desc">Inteligentne wizualizacje dźwięku z systemu lub podłączonego programu.</p>
+          <div class="tech">
+              <span class="chip"><svg aria-hidden="true" focusable="false" viewBox="0 0 312.553 312.553" xmlns="http://www.w3.org/2000/svg"> <path fill="currentColor" d="M302.553,0H10C4.477,0,0,4.478,0,10v292.553c0,5.522,4.477,10,10,10h292.553c5.523,0,10-4.478,10-10V10 C312.553,4.478,308.076,0,302.553,0z M122.031,193.288c-9.481,8.296-21.592,12.865-34.102,12.865 c-28.108,0-50.976-22.4-50.976-49.934c0-27.47,22.868-49.818,50.976-49.818c12.527,0,24.597,4.53,33.987,12.756 c3.874,3.392,4.263,9.283,0.87,13.156c-3.393,3.874-9.283,4.263-13.157,0.869c-5.988-5.245-13.695-8.135-21.7-8.135 c-17.827,0-32.33,13.983-32.33,31.172c0,17.251,14.503,31.286,32.33,31.286c7.992,0,15.742-2.931,21.822-8.251 c3.875-3.393,9.765-2.998,13.156,0.877C126.298,184.007,125.906,189.898,122.031,193.288z M185.951,165.6h-18.789v18.79 c0,5.149-4.174,9.323-9.324,9.323s-9.324-4.174-9.324-9.323V165.6h-18.788c-5.149,0-9.324-4.174-9.324-9.323 s4.174-9.323,9.324-9.323h18.788v-18.789c0-5.149,4.174-9.323,9.324-9.323s9.324,4.174,9.324,9.323v18.789h18.789 c5.149,0,9.324,4.174,9.324,9.323S191.101,165.6,185.951,165.6z M266.276,165.6h-18.789v18.79c0,5.149-4.174,9.323-9.324,9.323 c-5.149,0-9.324-4.174-9.324-9.323V165.6h-18.788c-5.149,0-9.324-4.174-9.324-9.323s4.174-9.323,9.324-9.323h18.788v-18.789 c0-5.149,4.174-9.323,9.324-9.323c5.149,0,9.324,4.174,9.324,9.323v18.789h18.789c5.149,0,9.324,4.174,9.324,9.323 S271.426,165.6,266.276,165.6z"/> </svg>C++</span>
+              <span class="chip"><svg aria-hidden="true" focusable="false" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"> <g fill="currentColor" fill-rule="evenodd"> <path d="M128 226c-54.124 0-98-43.876-98-98s43.876-98 98-98 98 43.876 98 98-43.876 98-98 98zm0-7c50.258 0 91-40.742 91-91s-40.742-91-91-91-91 40.742-91 91 40.742 91 91 91z"/> <path d="M52.163 94.493C56.357 84.463 62.375 78.633 64 76.984c1.625-1.648 3.932-.844 5.477 0 1.545.845 40.273 39.636 42.002 41.584 1.728 1.948 3.56 4.854-1.401 4.854-4.962 0-53.708-.426-57.915-.716-4.208-.291-5.45-2.745-5.45-4.841s1.255-13.341 5.45-23.372zM99.015 51.34c10.059-4.127 17.23-3.856 19.545-3.872 2.315-.016 3.377 2.183 3.873 3.872.495 1.69.855 56.835.7 59.434-.156 2.6-.113 5.483-3.621 1.974-3.509-3.508-37.677-38.278-40.446-41.458-2.77-3.181-1.913-5.795-.43-7.277 1.482-1.482 10.32-8.545 20.38-12.673zm61.492.823c10.03 4.194 15.86 10.212 17.509 11.837 1.648 1.625.844 3.932 0 5.477-.845 1.545-39.636 40.273-41.584 42.002-1.948 1.728-4.854 3.56-4.854-1.401 0-4.962.426-53.708.716-57.915.291-4.208 2.745-5.45 4.841-5.45s13.341 1.255 23.372 5.45zm43.153 46.852c4.127 10.059 3.856 17.23 3.872 19.545.016 2.315-2.183 3.377-3.872 3.873-1.69.495-56.835.855-59.434.7-2.6-.156-5.483-.113-1.974-3.621 3.508-3.509 38.278-37.677 41.458-40.446 3.181-2.77 5.795-1.913 7.277-.43 1.482 1.482 8.545 10.32 12.673 20.38zm-.823 62.492c-4.194 10.03-10.212 15.86-11.837 17.509-1.625 1.648-3.932.844-5.477 0-1.545-.845-40.273-39.636-42.002-41.584-1.728-1.948-3.56-4.854 1.401-4.854 4.962 0 53.708.426 57.915.716 4.208.291 5.45 2.745 5.45 4.841s-1.255 13.341-5.45 23.372zm-46.852 43.153c-10.059 4.127-17.23 3.856-19.545 3.872-2.315.016-3.377-2.183-3.873-3.872-.495-1.69-.855-56.835-.7-59.434.156-2.6.113-5.483 3.621-1.974 3.509 3.508 37.677 38.278 40.446 41.458 2.77 3.181 1.913 5.795.43 7.277-1.482 1.482-10.32 8.545-20.38 12.673zm-61.492-.823c-10.03-4.194-15.86-10.212-17.509-11.837-1.648-1.625-.844-3.932 0-5.477.845-1.545 39.636-40.273 41.584-42.002 1.948-1.728 4.854-3.56 4.854 1.401 0 4.962-.426 53.708-.716 57.915-.291 4.208-2.745 5.45-4.841 5.45s-13.341-1.255-23.372-5.45zM51.34 156.985c-4.127-10.059-3.856-17.23-3.872-19.545-.016-2.315 2.183-3.377 3.872-3.873 1.69-.495 56.835-.855 59.434-.7 2.6.156 5.483.113 1.974 3.621-3.508 3.509-38.278 37.677-41.458 40.446-3.181 2.77-5.795 1.913-7.277.43-1.482-1.482-8.545-10.32-12.673-20.38z"/> </g> </svg>JUCE</span>
+          </div>
+            <span class="btn is-disabled">Wkrótce</span>
+        </div>
+
+        <div class="prose">
+        <p>Interaktywny program na Windows wyświetlający pomysłowe i użyteczne wizualizacje dźwięku — dla producentów muzycznych i znudzonych słuchaczy.</p>
+        <h2>Dlaczego stworzyłem olekViz?</h2>
+        <p>Zacząłem tworzyć olekViz w odpowiedzi na rosnącą popularność krótkich materiałów, w których producenci muzyczni pokazują w mediach społecznościowych swój proces tworzenia muzyki. Program ma wizualizować odtwarzany dźwięk, tak aby takie nagrania były ciekawsze i przyjemniejsze w odbiorze.</p>
+        <h2>Co zawiera ten projekt?</h2>
+        <p>olekViz jest wciąż w budowie, ale jak dotąd…</p>
+        <ul>
+          <li>Analiza FFT dźwięku tworząca wizualizację analizatora widma</li>
+          <li>Wizualizacja przebiegu fali (waveform)</li>
+          <li>Możliwość nasłuchiwania dźwięku z całego systemu przy użyciu WASAPI</li>
+          <li>Wyszukiwanie i przechwytywanie procesów Windows</li>
+        </ul>
+        </div>
+      </div>
+
+        <footer class="foot">
+          <span>Alex Wardega — stworzone w Nowej Zelandii</span>
+          <span><a href="https://github.com/0lekW" target="_blank" rel="noopener">źródło na GitHubie</a></span>
+        </footer>
+    </main>
   </div>
 
-  <p>Najnowszy projekt: interaktywna aplikacja Windows wyświetlająca wizualizacje audio dla producentów muzyki.</p>
-  <h2>Dlaczego?</h2>
-  <p>Aby uatrakcyjnić krótkie materiały wideo z procesu produkcji muzyki — czytelne, dynamiczne widoki dźwięku.</p>
-  <h2>Co zawiera?</h2>
-  <ul>
-    <li>Analiza FFT (spectrum)</li>
-    <li>Waveform</li>
-    <li>Przechwytywanie dźwięku systemowego (WASAPI)</li>
-    <li>Obsługa procesów Windows / przechwytywanie</li>
-  </ul>
-</main>
-<footer class="site-footer">
-  <p>Alex Wardega | Stworzone w Nowej Zelandii</p>
-  <p class="credits">Kod źródłowy: <a href="https://github.com/0lekW" target=_blank rel=noopener>GitHub</a>.</p>
-</footer>
-<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-<script src="/assets/particles-init.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="/assets/particles-init.js" defer></script>
 </body>
 </html>
