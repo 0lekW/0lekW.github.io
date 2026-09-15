@@ -1,5 +1,5 @@
 // Ambient particle field behind the page.
-// Warm palette to match #120c0e — embers rather than cold white dots.
+// Warm palette to match #120c0e: embers rather than cold white dots.
 (function () {
   if (typeof particlesJS !== "function") return;
 

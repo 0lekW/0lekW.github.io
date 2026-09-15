@@ -1,10 +1,10 @@
 /* ─────────────────────────────────────────────────────────────
-   Alex Wardega — olek.co.nz
+   Alex Wardega / olek.co.nz
    Palette anchored on #120c0e (warm plum-black).
    Identity font: JetBrains Mono. Prose: Inter.
 
    Layout: full-bleed. The rail pins to the left edge and content runs
-   out to the right edge — nothing is centred in the viewport. Running
+   out to the right edge; nothing is centred in the viewport. Running
    text still gets a --measure cap so lines stay readable on a wide
    monitor; grids and rows take all the width there is.
    ───────────────────────────────────────────────────────────── */
@@ -22,7 +22,7 @@
   --text-dim:    #a3918f;
   --text-faint:  #6d5d5f;
 
-  /* Accent — ember amber */
+  /* Accent: ember amber */
   --accent:      #f2a65a;
   --accent-dim:  #c9793a;
 
@@ -146,7 +146,7 @@ body {
   transition: color var(--ease);
 }
 
-/* The marker tick — grows and warms on hover/active. Same visual language
+/* The marker tick: grows and warms on hover/active. Same visual language
    as the section headings, the h2s and the list bullets. */
 .rail-nav a::before {
   content: '';
@@ -163,7 +163,7 @@ body {
 .rail-nav a[aria-current="page"] { color: var(--accent); }
 .rail-nav a[aria-current="page"]::before { width: 1.45rem; background: var(--accent); }
 
-/* Resume is a download, not a page — mark it so the nav doesn't lie. */
+/* Resume is a download, not a page, so mark it so the nav doesn't lie. */
 .rail-nav a.dl::after {
   content: '↓';
   font-size: 0.9em;
@@ -310,7 +310,7 @@ body {
 
 .row:hover { border-color: var(--accent-dim); background: var(--bg-tint); }
 
-/* The old card art, brought back as a backdrop — masked so it fades out
+/* The old card art, brought back as a backdrop, masked so it fades out
    before it reaches the text on the left. */
 .row-bg {
   position: absolute;
@@ -387,7 +387,7 @@ body {
 }
 
 /* ── Project gallery (the /projects page only) ───────────────── */
-/* The home page uses .rows above — compact, scannable. This variant is
+/* The home page uses .rows above: compact, scannable. This variant is
    image-led and taller, so ten of them fill a full-width page instead of
    leaving it feeling sparse. */
 
@@ -633,6 +633,7 @@ body {
   border-radius: var(--radius);
   background: var(--bg-raise);
   padding: 1.85rem;
+  margin-bottom: 2.25rem; /* same gap as figure, so the prose doesn't butt up against the card */
 }
 
 .showcase-top {
@@ -721,8 +722,8 @@ figure {
   max-width: var(--measure);
 }
 
-/* A project page opens on its banner — .main already supplies the top space. */
-.main > figure:first-child { margin-top: 0; }
+/* A project page opens on its banner; .main already supplies the top space. */
+.main-body > figure:first-child { margin-top: 0; }
 
 figure img {
   display: block;
@@ -741,7 +742,7 @@ figure img {
 .photos img {
   display: block;
   width: 100%;
-  /* height:auto is required — the intrinsic height="" attribute is a
+  /* height:auto is required: the intrinsic height="" attribute is a
      presentation attribute that would otherwise beat aspect-ratio. */
   height: auto;
   aspect-ratio: 4 / 3;
@@ -815,7 +816,7 @@ figure img {
     justify-content: space-between;
   }
 
-  /* Rail is static here, so there is nothing to line the footer up with —
+  /* Rail is static here, so there is nothing to line the footer up with;
      drop the full-height stretch or short pages gain a big empty gap. */
   .main {
     padding: 2.5rem 0 2.5rem;
