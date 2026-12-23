@@ -280,7 +280,6 @@ def render_post_page(post: Post) -> str:
         <a href="/en/">home</a>
         <a href="/en/projects">projects</a>
         <a href="/en/blog" aria-current="page">blog</a>
-        <a href="/en/about">about</a>
         <a class="dl" href="/assets/AlexW_Resume.pdf" download>resume</a>
         <span class="lang"><span class="on">EN</span> / <a href="/pl/" hreflang="pl">PL</a></span>
       </nav>
@@ -364,7 +363,6 @@ def render_blog_index(posts: list[Post]) -> str:
         <a href="/en/">home</a>
         <a href="/en/projects">projects</a>
         <a href="/en/blog" aria-current="page">blog</a>
-        <a href="/en/about">about</a>
         <a class="dl" href="/assets/AlexW_Resume.pdf" download>resume</a>
         <span class="lang"><span class="on">EN</span> / <a href="/pl/" hreflang="pl">PL</a></span>
       </nav>
