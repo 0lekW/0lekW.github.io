@@ -1,22 +1,29 @@
 // Ambient particle field behind the page.
-// Warm palette to match #120c0e: embers rather than cold white dots.
+// Reads --particle-1..3 from CSS so switching themes updates particles automatically.
 (function () {
   if (typeof particlesJS !== "function") return;
 
   var calm = window.matchMedia &&
              window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  var styles = getComputedStyle(document.documentElement);
+  var colors = [
+    styles.getPropertyValue("--particle-1").trim() || "#c4bbaf",
+    styles.getPropertyValue("--particle-2").trim() || "#a5978b",
+    styles.getPropertyValue("--particle-3").trim() || "#8d5b4c"
+  ];
+
   particlesJS("particles-js", {
     particles: {
-      number: { value: 140, density: { enable: true, value_area: 900 } },
-      color: { value: ["#f2a65a", "#c9793a", "#a3918f"] },
+      number: { value: 130, density: { enable: true, value_area: 900 } },
+      color: { value: colors },
       shape: { type: "circle" },
-      opacity: { value: 0.28, random: true },
+      opacity: { value: 0.26, random: true },
       size: { value: 2, random: true },
       line_linked: { enable: false },
       move: {
         enable: !calm,
-        speed: 0.8,
+        speed: 0.75,
         random: true,
         straight: false,
         out_mode: "out"

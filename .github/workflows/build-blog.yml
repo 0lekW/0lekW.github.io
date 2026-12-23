@@ -1,0 +1,35 @@
+name: Build Blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "posts/**"
+      - "build_blog.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build blog pages
+        run: python build_blog.py
+
+      - name: Commit generated HTML
+        run: |
+          if [ -n "$(git status --porcelain en/blog en/index.html pl/index.html)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add en/blog en/index.html pl/index.html
+            git commit -m "chore: rebuild blog"
+            git push
+          fi
